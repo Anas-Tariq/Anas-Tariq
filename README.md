@@ -28,6 +28,3 @@ Currently deepening: TypeScript, testing and accessibility.
 [Portfolio](https://anas-tariq.github.io/portfolio/) ·
 [LinkedIn](https://www.linkedin.com/in/anas-tariqq/) ·
 [Email](mailto:anas.tali286@gmail.com)
-
-Open to Frontend Engineer roles: relocation to Saudi Arabia or the Gulf, or
-remote with EU or US teams.
